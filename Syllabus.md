@@ -78,7 +78,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 1 (9/11):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  
 
-**Week 2 (9/18):**  Go through usability reviews.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and, based on what you find there, do a simple usability review... find an example in your world of a good and a bad interface and tell me what you think.  Make a blog/GitHub/something so I can see your work.  Steve from BAM visits the class.
+**Week 2 (9/18):**  Go through usability reviews.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and, based on what you find there, do a simple usability review... find an example in your world of a good and a bad interface and tell me what you think.  Make a blog/GitHub/something so I can see your work.  Steve McIntosh from BAM visits the class.
 
 **Week 3 (9/25):**  Look at usability reviews.  Assign Lidwell/Holden/Butler presentations (1 week).
 
