@@ -76,17 +76,17 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/11):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and, based on what you find there, do a simple usability review... find an example in your world of a good and a bad interface and tell me what you think.  Make a blog/GitHub/something so I can see your work.
+**Week 1 (9/11):** Introduction to the class.  Introduction to the subject.  Intro to Max/MSP.  HW: Watch _Objectified_ (https://www.youtube.com/watch?v=HXSS6IyDQpU).  
 
-**Week 2 (9/18):**  Go through usability reviews.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Assign Lidwell/Holden/Butler presentations (2 weeks).
+**Week 2 (9/18):**  Go through usability reviews.  Ontology of Human-Computer interfaces and basic interaction language.  HW: Read Norman chapter 1-3, Moggridge chapter 1.  Look around usability.gov (https://www.usability.gov/what-and-why/interaction-design.html) and, based on what you find there, do a simple usability review... find an example in your world of a good and a bad interface and tell me what you think.  Make a blog/GitHub/something so I can see your work.  Steve from BAM visits the class.
 
-**Week 3 (9/25):**  EAT stuff.  Field trip to NYU-X (TBD).
+**Week 3 (9/25):**  Look at usability reviews.  Assign Lidwell/Holden/Butler presentations (1 week).
 
-**Week 4 (10/2):** Review Lidwell presentations.  Discuss Norman and Moggridge and talk about the cognition of IxD.  Talk about mapping, filters, and feedback.  HW: Read Norman chapter 4-5.  Do prototype #1 (instruments).
+**Week 4 (10/2):** Review Lidwell presentations.  Discuss Norman and Moggridge and talk about the cognition of IxD.  Talk about mapping, filters, and feedback.  HW: Read Norman chapter 4-5.  Do prototype #1.
 
-**Week 5 (10/16):** Review instruments prototypes.  Constraints, errors, and the signal to noise ratio.  HW: Read Moggridge 2-3.  Do prototype #2 (clocks).
+**Week 5 (10/16):** Review prototypes.  Constraints, errors, and the signal to noise ratio.  HW: Read Moggridge 2-3.  Do prototype #2.
 
-**Week 6 (10/23):** Review clocks prototypes.  Metaphors and conceptual models.  HW: Read Moggridge 4-6.  Do prototype #3 (story).
+**Week 6 (10/23):** Review prototypes.  Metaphors and conceptual models.  HW: Read Moggridge 4-6.  Do prototype #3 (story).
 
 **Week 7 (10/30):** Review story prototypes. Emotion, affect, and design rationales.  HW: Midterm prototypes.
 
