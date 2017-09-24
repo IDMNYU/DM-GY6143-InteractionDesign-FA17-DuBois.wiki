@@ -1,1 +1,11 @@
-coming soon...
+List of links to blogs:
+
+[Jixuan Sun](http://interaction-design-studio.blogspot.com)
+
+[Brandon Kader](https://www.brandonkader.com/interaction-design-studio)
+
+[Steven Simon](http://stevensimon-portfolio.com/itp/interactionDesign.html)
+
+[Shutin Jiang](https://medium.com/@sj2615)
+
+
