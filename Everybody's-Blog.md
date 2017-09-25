@@ -9,3 +9,6 @@ List of links to blogs:
 [Shutin Jiang](https://medium.com/@sj2615)
 
 [Yibing Qian](https://medium.com/@yq674/short-usability-review-ecf46b3558bd)
+
+[Alejandra Rodriguez](https://medium.com/@aletrejo)
+
