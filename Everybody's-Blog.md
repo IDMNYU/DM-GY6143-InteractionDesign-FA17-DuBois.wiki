@@ -12,3 +12,4 @@ List of links to blogs:
 
 [Alejandra Rodriguez](https://medium.com/@aletrejo)
 
+[Subiksha Sureender](https://wp.nyu.edu/subzinteraction/)
