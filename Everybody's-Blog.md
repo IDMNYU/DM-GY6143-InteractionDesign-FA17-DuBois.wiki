@@ -15,3 +15,5 @@ List of links to blogs:
 [Subiksha Sureender](https://wp.nyu.edu/subzinteraction/)
 
 [Elsie Zheng](https://designbyelsie.wordpress.com)
+
+[Mint Boonyapanachoti](http://www.worayalab.com/itp-nyu#/interaction-design-studio/)
