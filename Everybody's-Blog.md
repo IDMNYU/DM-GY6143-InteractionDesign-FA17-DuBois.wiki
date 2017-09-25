@@ -23,3 +23,5 @@ List of links to blogs:
 [Sharon Lee](https://medium.com/@sharonh_lee)
 
 [Jennifer Tis](http://www.jennifertis.com/category/itp/fall2017/ixd/ )
+
+[Xi Yao](https://medium.com/@xy993/mta-vs-beijing-subway-8a8a7b4fcc9a)
