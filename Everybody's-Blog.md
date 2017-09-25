@@ -6,7 +6,7 @@ List of links to blogs:
 
 [Steven Simon](http://stevensimon-portfolio.com/itp/interactionDesign.html)
 
-[Shutin Jiang](https://medium.com/@sj2615)
+[Shuting Jiang](https://medium.com/@sj2615)
 
 [Yibing Qian](https://medium.com/@yq674/short-usability-review-ecf46b3558bd)
 
