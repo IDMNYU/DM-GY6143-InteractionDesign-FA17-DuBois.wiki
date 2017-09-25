@@ -17,3 +17,5 @@ List of links to blogs:
 [Elsie Zheng](https://designbyelsie.wordpress.com)
 
 [Mint Boonyapanachoti](http://www.worayalab.com/itp-nyu#/interaction-design-studio/)
+
+[Luqian Chen](https://luqianchen.blogspot.com/2017/09/interaction-design-studio-i.html)
