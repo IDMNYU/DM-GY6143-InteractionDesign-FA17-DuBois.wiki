@@ -19,3 +19,6 @@ List of links to blogs:
 [Mint Boonyapanachoti](http://www.worayalab.com/itp-nyu#/interaction-design-studio/)
 
 [Luqian Chen](https://luqianchen.blogspot.com/2017/09/interaction-design-studio-i.html)
+
+[Sharon Lee](https://medium.com/@sharonh_lee)
+
