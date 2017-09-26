@@ -12,4 +12,4 @@ Cross-reference the terms on that sheet with their definitions in the book.  The
 
 **Step 3**
 
-Prep me post as a short crash course on your terms.  The terms I gave each of you are related: try and tease out a narrative thread between them.  For the post, your terms, some illustrating pictures and a few paragraphs of writing are fine.  In class, we will go around the room and talk through the terms, so be prepared to give a short (5 minute MAX) presentation on your terms and what they mean to you.  I want to try to do this all in the first half of the class.
+Make me a post as a short crash course on your terms.  The terms I gave each of you are related: try and tease out a narrative thread between them.  For the post, your terms, some illustrating pictures and a few paragraphs of writing are fine.  In class, we will go around the room and talk through the terms, so be prepared to give a short (5 minute MAX) presentation on your terms and what they mean to you.  I want to try to do this all in the first half of the class.
